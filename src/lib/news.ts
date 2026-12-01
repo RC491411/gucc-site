@@ -37,6 +37,22 @@ export const NEWS: NewsItem[] = [
       "https://www.linkedin.com/posts/geneva-university-commodities-club_commodities-geneva-unige-activity-7528359299929255936-BSMa",
   },
   {
+    id: "speaker-florence-schurch",
+    date: "2026-12-01",
+    tag: { en: "Speaker", fr: "Intervenante" },
+    title: {
+      en: "Meet the speaker: Florence Schurch, SUISSENÉGOCE",
+      fr: "Intervenante : Florence Schurch, SUISSENÉGOCE",
+    },
+    summary: {
+      en: "Florence Schurch, Secretary General of SUISSENÉGOCE, the Swiss Association of Commodity Trading and Shipping, since 2020, joins our round table on 10 December as third panelist. She represents the sector before national and international authorities and supports education and training for the next generation. Only a few seats remain.",
+      fr: "Florence Schurch, secrétaire générale de SUISSENÉGOCE, l'association suisse du négoce et de l'affrètement de matières premières, depuis 2020, rejoint notre table ronde du 10 décembre comme troisième intervenante. Elle représente le secteur auprès des autorités nationales et internationales et soutient la formation de la relève. Il ne reste que quelques places.",
+    },
+    image: "/news/speaker-florence-schurch.jpg",
+    linkedin:
+      "https://www.linkedin.com/posts/geneva-university-commodities-club_commodities-geneva-unige-activity-7533432202047557632-D5-h",
+  },
+  {
     id: "speaker-dave-behrends",
     date: "2026-11-23",
     tag: { en: "Speaker", fr: "Intervenant" },
