@@ -6,7 +6,7 @@ import { ensureGsap, getLenis, prefersReducedMotion, richMotion, scrollState, se
 /**
  * Global motion layer mounted once in the root:
  * Lenis smooth scroll synced to GSAP ScrollTrigger, scroll progress bar,
- * custom cursor, magnetic elements ([data-magnetic]), 3D tilt with glare ([data-tilt])
+ * magnetic elements ([data-magnetic]), 3D tilt with glare ([data-tilt])
  * and a curtain transition between routes.
  */
 export function MotionRoot() {
@@ -37,7 +37,6 @@ export function MotionRoot() {
   return (
     <>
       <ScrollProgress />
-      {rich ? <Cursor /> : null}
       <RouteCurtain pathname={pathname} />
     </>
   );
@@ -105,76 +104,6 @@ function ScrollProgress() {
         style={{ transform: "scaleX(0)" }}
       />
     </div>
-  );
-}
-
-function Cursor() {
-  const dot = useRef<HTMLDivElement>(null);
-  const ring = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const pos = { x: -100, y: -100 };
-    const ringPos = { x: -100, y: -100 };
-    let visible = false;
-    let raf = 0;
-    const root = document.documentElement;
-    root.classList.add("custom-cursor");
-
-    const onMove = (e: PointerEvent) => {
-      pos.x = e.clientX;
-      pos.y = e.clientY;
-      if (!visible) {
-        visible = true;
-        ringPos.x = pos.x;
-        ringPos.y = pos.y;
-        dot.current?.classList.add("is-visible");
-        ring.current?.classList.add("is-visible");
-      }
-      const target = e.target as Element | null;
-      const interactive = target?.closest("a, button, [role='button'], [data-cursor], label, select");
-      const text = target?.closest("input, textarea");
-      ring.current?.classList.toggle("is-hover", !!interactive && !text);
-      ring.current?.classList.toggle("is-text", !!text);
-      dot.current?.classList.toggle("is-text", !!text);
-    };
-    const onLeave = () => {
-      visible = false;
-      dot.current?.classList.remove("is-visible");
-      ring.current?.classList.remove("is-visible");
-    };
-    const onDown = () => ring.current?.classList.add("is-down");
-    const onUp = () => ring.current?.classList.remove("is-down");
-    const loop = () => {
-      ringPos.x += (pos.x - ringPos.x) * 0.18;
-      ringPos.y += (pos.y - ringPos.y) * 0.18;
-      if (dot.current) dot.current.style.transform = `translate3d(${pos.x}px, ${pos.y}px, 0)`;
-      if (ring.current) ring.current.style.transform = `translate3d(${ringPos.x}px, ${ringPos.y}px, 0)`;
-      raf = requestAnimationFrame(loop);
-    };
-    raf = requestAnimationFrame(loop);
-    window.addEventListener("pointermove", onMove, { passive: true });
-    document.addEventListener("pointerleave", onLeave);
-    window.addEventListener("pointerdown", onDown);
-    window.addEventListener("pointerup", onUp);
-    return () => {
-      cancelAnimationFrame(raf);
-      root.classList.remove("custom-cursor");
-      window.removeEventListener("pointermove", onMove);
-      document.removeEventListener("pointerleave", onLeave);
-      window.removeEventListener("pointerdown", onDown);
-      window.removeEventListener("pointerup", onUp);
-    };
-  }, []);
-
-  return (
-    <>
-      <div ref={ring} aria-hidden className="gucc-cursor-ring">
-        <span />
-      </div>
-      <div ref={dot} aria-hidden className="gucc-cursor-dot">
-        <span />
-      </div>
-    </>
   );
 }
 

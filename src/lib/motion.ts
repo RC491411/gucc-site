@@ -24,7 +24,7 @@ export function isFinePointer() {
   return window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 }
 
-/** Rich effects (3D, tilt, cursor, smooth scroll) only on capable desktops without reduced motion. */
+/** Rich effects (3D, tilt, smooth scroll) only on capable desktops without reduced motion. */
 export function richMotion() {
   return isFinePointer() && !prefersReducedMotion();
 }
