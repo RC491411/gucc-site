@@ -69,8 +69,8 @@ export const founders = [
       en: "Co-founder. A University of Geneva graduate pursuing a Master’s in Finance at HEC Lausanne and SUISSENÉGOCE’s Operator Certificate, he connects students with Geneva’s commodity ecosystem. Of Guinean origin, he is interested in metals, mining and the role of natural resources in West Africa’s development.",
     },
     facts: {
-      fr: ["Certificat d’opérateur, SUISSENEGOSSE", "Soutien au développement en Afrique de l’Ouest", "Métaux et biocarburants", "MSc en finance, HEC Lausanne"],
-      en: ["Operator’s certificate, SUISSENEGOSSE", "Support development in West africa", "Metals and Biofuels", "MSc of Finance, HEC Lausanne"],
+      fr: ["Certificat d’opérateur, SUISSENÉGOCE", "Soutien au développement en Afrique de l’Ouest", "Métaux et biocarburants", "MSc en finance, HEC Lausanne"],
+      en: ["Operator’s certificate, SUISSENÉGOCE", "Support development in West africa", "Metals and Biofuels", "MSc of Finance, HEC Lausanne"],
     },
     long: {
       fr: ["Diplômé de l’Université de Genève, Mamadou poursuit un master en finance à HEC Lausanne et le certificat d’opérateur de SUISSENÉGOCE. En tant que co-fondateur, il contribue à rapprocher les étudiants de l’écosystème genevois des matières premières. D’origine guinéenne, il s’intéresse particulièrement aux métaux et au secteur minier, ainsi qu’à la manière dont les ressources naturelles peuvent soutenir le développement de l’Afrique de l’Ouest."],
