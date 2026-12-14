@@ -86,8 +86,8 @@ export const heroPanels = [
     title: { fr: "Blé", en: "Wheat" },
     kicker: { fr: "Agricoles", en: "Agriculture" },
     body: {
-      fr: "Le blé est la première calorie du monde. Une sécheresse, un gel ou un corridor bloqué se lit d'abord dans les carnets agricoles. Comprendre cette récolte, c'est comprendre la sécurité alimentaire.",
-      en: "Wheat is the world's first calorie. A drought, a frost or a blocked corridor shows up first in the agricultural books. To read this harvest is to read food security.",
+      fr: "Avec le riz, le blé est une céréale de base de l'humanité : environ un cinquième des calories et des protéines consommées dans le monde. Sécheresse, gel ou route d'exportation bloquée font vite bouger les prix des céréales.",
+      en: "With rice, wheat is a staple of the human diet: about a fifth of the calories and protein people consume worldwide. A drought, a frost or a blocked export route quickly moves grain prices.",
     },
   },
   {
@@ -143,14 +143,13 @@ export const copy = {
     stats: [
       { value: "2026", label: "Fondation" },
       { value: "UNIGE", label: "Université de Genève" },
-      { value: "10", label: "Membres au maximum" },
       { value: "Genève", label: "Place mondiale du négoce" },
     ],
     club: {
       kicker: "Le club",
       title: "Une association étudiante, un pont vers le marché.",
       body: "Créé le 1er septembre 2026, le Geneva University Commodities Club (GUCC) est une association étudiante à but non lucratif, basée à Genève.",
-      aside: "Cercle volontairement restreint. Dix membres au maximum, pour rester proches des desks, des personnes et du marché.",
+      aside: "Le club réunit des étudiants intéressés par les matières premières et est ouvert à ceux qui partagent ses buts.",
     },
     missions: {
       kicker: "Missions",
@@ -221,7 +220,7 @@ export const copy = {
     join: {
       kicker: "Adhésion",
       title: "Rejoindre le club.",
-      lead: "Le club est limité à dix membres. Peuvent candidater les étudiants de l'Université de Genève qui souscrivent à nos buts, ainsi que, à titre exceptionnel, des étudiants d'autres hautes écoles et les alumni UNIGE.",
+      lead: "Peuvent candidater les étudiants de l'Université de Genève qui souscrivent à nos buts, ainsi que, à titre exceptionnel, des étudiants d'autres hautes écoles et les alumni UNIGE.",
       how: "La demande se forme par écrit auprès du Comité. Envoyez votre candidature via notre formulaire de contact.",
       fields: {
         first: "Prénom",
@@ -329,14 +328,13 @@ export const copy = {
     stats: [
       { value: "2026", label: "Founded" },
       { value: "UNIGE", label: "University of Geneva" },
-      { value: "10", label: "Members at most" },
       { value: "Geneva", label: "Global trading hub" },
     ],
     club: {
       kicker: "The club",
       title: "A student association. A bridge into the market.",
       body: "Established on 1 September 2026, the Geneva University Commodities Club (GUCC) is a non-profit student association based in Geneva.",
-      aside: "A deliberately small circle. Ten members at most, to stay close to the desks, the people and the market.",
+      aside: "The club brings together students interested in commodities and is open to those who share its aims.",
     },
     missions: {
       kicker: "Missions",
@@ -407,7 +405,7 @@ export const copy = {
     join: {
       kicker: "Membership",
       title: "Join the club.",
-      lead: "The club is capped at ten members. Students of the University of Geneva who subscribe to our aims may apply. Students from other universities and UNIGE alumni may be admitted on an exceptional basis.",
+      lead: "Students of the University of Geneva who subscribe to our aims may apply. Students from other universities and UNIGE alumni may be admitted on an exceptional basis.",
       how: "Membership is requested in writing to the Committee. Send your application through our contact form.",
       fields: {
         first: "First name",

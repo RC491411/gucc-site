@@ -99,13 +99,13 @@ export const missionsPage = {
           "Meetings with professionals of the Geneva trading ecosystem",
           "Insights into trading, operations, risk and trade finance careers",
           "Links with alumni and other student associations",
-          "A small circle of ten members, close to the desks",
+          "A club open to students who share its aims",
         ],
         fr: [
           "Rencontres avec les professionnels de l'écosystème genevois du négoce",
           "Regards sur les métiers du trading, des opérations, du risque et du trade finance",
           "Des liens avec les alumni et d'autres associations étudiantes",
-          "Un petit cercle de dix membres, proche des desks",
+          "Un club ouvert aux étudiants qui partagent ses buts",
         ],
       } as LL,
     },
@@ -194,8 +194,8 @@ export const marketsPage = {
       fr: "Léger, recyclable et très énergivore à produire, son coût est étroitement lié au prix de l'électricité. Utilisé dans le transport, l'emballage et la construction.",
     },
     WHEAT: {
-      en: "The world's first calorie. Weather, export policies and Black Sea corridors move its price.",
-      fr: "La première calorie du monde. Météo, politiques d'exportation et corridors de la mer Noire font bouger son prix.",
+      en: "One of humanity's two staple cereals, with rice (about 20% of calories). Weather, export policies and Black Sea shipments move its price.",
+      fr: "L'une des deux céréales de base de l'humanité, avec le riz (environ 20 % des calories). Météo, politiques d'exportation et flux de la mer Noire font bouger son prix.",
     },
     CORN: {
       en: "Feed, food and ethanol at once. The United States, Brazil, Argentina and Ukraine are among the leading exporters.",
