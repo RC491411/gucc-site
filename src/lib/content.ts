@@ -134,7 +134,7 @@ export const copy = {
       kicker: "",
       title: "De l'auditoire au trading floor.",
       tagline: "Connecting Academia to Global Trade",
-      lead: "Le Geneva University Commodities Club relie les étudiants de l'UNIGE à l'écosystème mondial du négoce : pétrole, métaux, agricoles.",
+      lead: "Le Geneva University Commodities Club relie les étudiants à l'écosystème mondial du négoce : pétrole, métaux, agricoles.",
       place: "Depuis Genève, l'une des capitales du commodity trading.",
       cta: "Devenir membre",
       secondary: "Voir les missions",
@@ -173,7 +173,7 @@ export const copy = {
         {
           key: "networking",
           title: "Networking",
-          body: "Créer un pont direct entre les étudiants de l'Université de Genève et les professionnels de l'écosystème marchand genevois et international.",
+          body: "Créer un pont direct entre les étudiants et les professionnels de l'écosystème marchand genevois et international.",
         },
       ],
     },
@@ -220,7 +220,7 @@ export const copy = {
     join: {
       kicker: "Adhésion",
       title: "Rejoindre le club.",
-      lead: "Peuvent candidater les étudiants de l'Université de Genève qui souscrivent à nos buts, ainsi que, à titre exceptionnel, des étudiants d'autres hautes écoles et les alumni UNIGE.",
+      lead: "Peuvent candidater les étudiants qui souscrivent à nos buts.",
       how: "La demande se forme par écrit auprès du Comité. Envoyez votre candidature via notre formulaire de contact.",
       fields: {
         first: "Prénom",
@@ -319,7 +319,7 @@ export const copy = {
       kicker: "",
       title: "From the lecture hall to the trading floor.",
       tagline: "Connecting Academia to Global Trade",
-      lead: "The Geneva University Commodities Club connects UNIGE students to the global trading ecosystem: oil, metals, agriculture.",
+      lead: "The Geneva University Commodities Club connects students to the global trading ecosystem: oil, metals, agriculture.",
       place: "From Geneva, one of the world's commodity capitals.",
       cta: "Become a member",
       secondary: "See our missions",
@@ -358,7 +358,7 @@ export const copy = {
         {
           key: "networking",
           title: "Networking",
-          body: "Build a direct bridge between University of Geneva students and professionals in Geneva and the international merchant ecosystem.",
+          body: "Build a direct bridge between students and professionals in Geneva and the international merchant ecosystem.",
         },
       ],
     },
@@ -405,7 +405,7 @@ export const copy = {
     join: {
       kicker: "Membership",
       title: "Join the club.",
-      lead: "Students of the University of Geneva who subscribe to our aims may apply. Students from other universities and UNIGE alumni may be admitted on an exceptional basis.",
+      lead: "Students who subscribe to our aims may apply.",
       how: "Membership is requested in writing to the Committee. Send your application through our contact form.",
       fields: {
         first: "First name",
